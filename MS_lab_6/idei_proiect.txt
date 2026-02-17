@@ -1,0 +1,14 @@
+PROIECT1
+->e bine
+->sa fac un prdator controlat de mine(care sa fie invincibil si sa nu se reproduca)
+->sa adaug efect de linii pe mapa sa pot sa-il dezactivez de la tastatura
+->sa numar cati mananc cu pradatorul meu
+->sa adaug cate un boost de viteza ca o bulina galbena pentru pradator 
+->sa invat codul
+
+PROIECT2
+->e bine
+->fa-l mai interactiv,aduga comenzi de la tastatura pentru pereti
+->adauga un medic care sa vindece bolnavii
+->adauga resurse care se spameaza si daca sunt consumate agentii se imbolnavesc
+->sa invat codul

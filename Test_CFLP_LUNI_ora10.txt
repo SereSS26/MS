@@ -1,0 +1,70 @@
+Set test 2 Luni 10-12
+Cerințe pentru finalizare
+SUBIECT 1
+
+1. Implementați o funcție FilterAndTransform 
+
+Scrieți o funcție care primește: 
+
+o listă de numere întregi intList, 
+
+un predicat Func<int,bool> predicate, 
+
+o funcție de transformare Func<int,string>transformer. Funcția va returna o listă de stringuri obținută prin filtrarea elementelor care satisfac predicatul și aplicarea transformării asupra lor. (1p)
+
+2. a) Folosind LINQ, implementați o funcție care primește o listă de stringuri și returnează numărul de stringuri distincte (case-insensitive) a căror lungime este divizibilă cu 3. (1p) 
+b) Folosind LINQ, implementați o funcție care primește o listă de numere întregi și o condiție Func<int,bool>. Funcția va returna true dacă toate elementele satisfac condiția. (1p) 
+
+3. Sistem de gestionare a vehiculelor 
+
+Clasa abstractă Vehicle (Brand: string read-only, Speed: double public get, private set, Accelerate() abstract) (1 p) 
+
+Clase derivate Car și Bike (suprascriu Accelerate() diferit) 
+
+Car crește viteza cu un random în [10, 30], Bike cu [5, 15]. (1 p) 
+
+Clasa FleetManager (o singură listă de Vehicle, AddVehicle(), ShowStatus()) 
+
+Stochează o listă eterogenă de vehicule, tratează toate obiectele ca Vehicle.(1.5 p) 
+
+Clasa SpeedTimer (event Tick, _intervalMs, StartAsync() cu Task.Delay) 
+
+Eveniment care se declanșează periodic. (1.5 p) 
+
+Main : Contine+ 2 Bike, creați SpeedTimer la 1000ms, abonați OnTimerTick și porniți StartAsync() 
+
+ În OnTimerTick, apelați Accelerate() pe fiecare și afișați viteza.(1 p) 
+
+SUBIECT 2
+
+1. Implementați o funcție ApplyAndSum  Funcția primește: 
+
+o listă de numere întregi, 
+
+o funcție Func<int,int> transformer. Returnați suma tuturor valorilor obținute după aplicarea transformării asupra fiecărui element.  (1 p)
+
+2.
+
+a) Folosind LINQ, implementați o funcție care primește o listă de propoziții și returnează numărul total de cuvinte din propozițiile care conțin cel puțin un semn de punctuație (., !, ?). (1p)
+
+b) Folosind LINQ, implementați o funcție care primește o listă de float și un predicat Func<float,bool> și verifică dacă există cel puțin un element care satisface predicatul. (1p) 
+
+3.  Sistem de monitorizare a dispozitivelor smart 
+
+Clasa abstractă SmartDevice (Name: read-only, Status: string, UpdateStatus() abstract) (1 p) 
+
+Clase derivate LightBulb și SmartPlug (suprascriu UpdateStatus()) 
+
+LightBulb: alege aleator „On”/„Off”. SmartPlug: „Connected”/„Disconnected”.(1 p) 
+
+Clasa DeviceManager ( o listă de SmartDevice, AddDevice(), RefreshAll()) 
+
+Reține dispozitive, apelează UpdateStatus() pentru toate.(1.5 p) 
+
+Clasa DeviceTimer (un event Tick, StartAsync()) 
+
+Periodic, declanșează refresh.(1.5 p) 
+
+Main (integrare) cel putin 2 din fiecare dispozitiv
+
+Abonare RefreshAll() (sau metodă similară) la Tick și pornire timer.(1 p) 
